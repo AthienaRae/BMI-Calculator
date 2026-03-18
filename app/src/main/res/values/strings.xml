@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="bmi_result">BMI: %1$s\nCategory: %2$s</string>
+    <string name="invalid_input">Please enter valid weight and height</string>
+    <string name="underweight">Underweight</string>
+    <string name="normal_weight">Normal weight</string>
+    <string name="overweight">Overweight</string>
+    <string name="obese">Obese</string>
+</resources>
